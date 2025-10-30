@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<additional>
+    <inductionLoop id="loop_E2.23_1" lane="E2.23_1" pos="-1" freq="60" file="det_clusterJ11_J13_J21_J22.xml"/>
+    <inductionLoop id="loop_E0.101_0" lane="E0.101_0" pos="-1" freq="60" file="det_clusterJ11_J13_J21_J22.xml"/>
+    <inductionLoop id="loop_-E0.138_0" lane="-E0.138_0" pos="-1" freq="60" file="det_clusterJ11_J13_J21_J22.xml"/>
+    <inductionLoop id="loop_-E2.50_1" lane="-E2.50_1" pos="-1" freq="60" file="det_clusterJ11_J13_J21_J22.xml"/>
+    <inductionLoop id="loop_-E2.50_0" lane="-E2.50_0" pos="-1" freq="60" file="det_clusterJ11_J13_J21_J22.xml"/>
+    <inductionLoop id="loop_E0.101_1" lane="E0.101_1" pos="-1" freq="60" file="det_clusterJ11_J13_J21_J22.xml"/>
+    <inductionLoop id="loop_-E0.138_1" lane="-E0.138_1" pos="-1" freq="60" file="det_clusterJ11_J13_J21_J22.xml"/>
+    <inductionLoop id="loop_E2.23_0" lane="E2.23_0" pos="-1" freq="60" file="det_clusterJ11_J13_J21_J22.xml"/>
+    <inductionLoop id="loop_-E0.55_0" lane="-E0.55_0" pos="-1" freq="60" file="det_clusterJ15_J17_J8_J9.xml"/>
+    <inductionLoop id="loop_E0.18_1" lane="E0.18_1" pos="-1" freq="60" file="det_clusterJ15_J17_J8_J9.xml"/>
+    <inductionLoop id="loop_E1.22_1" lane="E1.22_1" pos="-1" freq="60" file="det_clusterJ15_J17_J8_J9.xml"/>
+    <inductionLoop id="loop_E1.22_0" lane="E1.22_0" pos="-1" freq="60" file="det_clusterJ15_J17_J8_J9.xml"/>
+    <inductionLoop id="loop_-E1.49_0" lane="-E1.49_0" pos="-1" freq="60" file="det_clusterJ15_J17_J8_J9.xml"/>
+    <inductionLoop id="loop_-E1.49_1" lane="-E1.49_1" pos="-1" freq="60" file="det_clusterJ15_J17_J8_J9.xml"/>
+    <inductionLoop id="loop_E0.18_0" lane="E0.18_0" pos="-1" freq="60" file="det_clusterJ15_J17_J8_J9.xml"/>
+    <inductionLoop id="loop_-E0.55_1" lane="-E0.55_1" pos="-1" freq="60" file="det_clusterJ15_J17_J8_J9.xml"/>
+</additional>

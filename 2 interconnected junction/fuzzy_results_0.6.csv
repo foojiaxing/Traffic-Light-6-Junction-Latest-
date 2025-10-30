@@ -1,0 +1,9 @@
+Metric,Value
+Total Waiting Time (s),1754751.0
+Average Vehicle Waiting Time (s),30.61537790494801
+Average Red Light Waiting Time (s),34.24874371859296
+Average Vehicle Speed (km/h),4.583533598894526
+FIS Threshold,0.6
+Fuzzy Logic Controller Wait Time (s),1754751.0
+Number of Signal Changes (J11...J22),0.0
+Number of Signal Changes (J15...J9),0.0

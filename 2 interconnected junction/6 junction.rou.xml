@@ -1,0 +1,42 @@
+<!--  Lighter traffic version for smoother simulation -->
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+
+    <!-- Flows at 180 veh/h -->
+    <flow id="f_0"  begin="0.00" from="E0" to="E0.148" via="E0.18 E0.55 E0.65 E0.101 E0.138" end="3600.00" vehsPerHour="180"/>
+    <flow id="f_1"  begin="0.00" from="E0" to="-E2"     via="E0.18 E0.55 E0.65 E0.101 -E2.23" end="3600.00" vehsPerHour="180"/>
+    <flow id="f_2"  begin="0.00" from="E0" to="E2.59"   via="E0.18 E0.55 E0.65 E0.101 E2.50"  end="3600.00" vehsPerHour="180"/>
+    <flow id="f_3"  begin="0.00" from="E0" to="-E1"     via="E0.18 -E1.22"                    end="3600.00" vehsPerHour="180"/>
+    <flow id="f_4"  begin="0.00" from="E0" to="E1.60"   via="E0.18 E1.49"                     end="3600.00" vehsPerHour="180"/>
+
+    <flow id="f_5"  begin="0.00" from="-E0.148" to="-E0"   via="-E0.138 -E0.101 -E0.65 -E0.55 -E0.18" end="3600.00" vehsPerHour="180"/>
+    <flow id="f_6"  begin="0.00" from="-E0.148" to="-E1"   via="-E0.138 -E0.101 -E0.65 -E0.55 -E1.22" end="3600.00" vehsPerHour="180"/>
+    <flow id="f_7"  begin="0.00" from="-E0.148" to="E1.60" via="-E0.138 -E0.101 -E0.65 -E0.55 E1.49"  end="3600.00" vehsPerHour="180"/>
+    <flow id="f_8"  begin="0.00" from="-E0.148" to="-E2"   via="-E0.138 -E2.23"                      end="3600.00" vehsPerHour="180"/>
+    <flow id="f_9"  begin="0.00" from="-E0.148" to="E2.59" via="-E0.138 E2.50"                       end="3600.00" vehsPerHour="180"/>
+
+    <flow id="f_10" begin="0.00" from="E1" to="E1.60"   via="E1.22 E1.49" end="3600.00" vehsPerHour="180"/>
+    <flow id="f_11" begin="0.00" from="E1" to="-E0"     via="E1.22 -E0.18" end="3600.00" vehsPerHour="180"/>
+    <flow id="f_12" begin="0.00" from="E1" to="E0.148"  via="E1.22 E0.55 E0.65 E0.101 E0.138" end="3600.00" vehsPerHour="180"/>
+    <flow id="f_13" begin="0.00" from="E1" to="-E2"     via="E1.22 E0.55 E0.65 E0.101 -E2.23" end="3600.00" vehsPerHour="180"/>
+    <flow id="f_14" begin="0.00" from="E1" to="E2.59"   via="E1.22 E0.55 E0.65 E0.101 E2.50" end="3600.00" vehsPerHour="180"/>
+
+    <flow id="f_15" begin="0.00" from="-E1.60" to="-E1"   via="-E1.49 -E1.22" end="3600.00" vehsPerHour="180"/>
+    <flow id="f_16" begin="0.00" from="-E1.60" to="-E0"   via="-E1.49 -E0.18" end="3600.00" vehsPerHour="180"/>
+    <flow id="f_17" begin="0.00" from="-E1.60" to="E0.148" via="-E1.49 E0.55 E0.65 E0.101 E0.138" end="3600.00" vehsPerHour="180"/>
+    <flow id="f_18" begin="0.00" from="-E1.60" to="-E2"   via="-E1.49 E0.55 E0.65 E0.101 -E2.23" end="3600.00" vehsPerHour="180"/>
+    <flow id="f_19" begin="0.00" from="-E1.60" to="E2.59" via="-E1.49 E0.55 E0.65 E0.101 E2.50" end="3600.00" vehsPerHour="180"/>
+
+    <flow id="f_20" begin="0.00" from="-E2.59" to="-E2"   via="-E2.50 -E2.23" end="3600.00" vehsPerHour="180"/>
+    <flow id="f_21" begin="0.00" from="-E2.59" to="E0.148" via="-E2.50 E0.138" end="3600.00" vehsPerHour="180"/>
+    <flow id="f_22" begin="0.00" from="-E2.59" to="-E0"   via="-E2.50 -E0.101 -E0.65 -E0.55 -E0.18" end="3600.00" vehsPerHour="180"/>
+    <flow id="f_23" begin="0.00" from="-E2.59" to="-E1"   via="-E2.50 -E0.101 -E0.65 -E0.55 -E1.22" end="3600.00" vehsPerHour="180"/>
+    <flow id="f_24" begin="0.00" from="-E2.59" to="E1.60" via="-E2.50 -E0.101 -E0.65 -E0.55 E1.49" end="3600.00" vehsPerHour="180"/>
+
+    <flow id="f_25" begin="0.00" from="E2" to="E2.59"   via="E2.23 E2.50" end="3600.00" vehsPerHour="180"/>
+    <flow id="f_26" begin="0.00" from="E2" to="E0.148"  via="E2.23 E0.138" end="3600.00" vehsPerHour="180"/>
+    <flow id="f_27" begin="0.00" from="E2" to="-E0"     via="E2.23 -E0.101 -E0.65 -E0.55 -E0.18" end="3600.00" vehsPerHour="180"/>
+    <flow id="f_28" begin="0.00" from="E2" to="-E1"     via="E2.23 -E0.101 -E0.65 -E0.55 -E1.22" end="3600.00" vehsPerHour="180"/>
+    <flow id="f_29" begin="0.00" from="E2" to="E1.60"   via="E2.23 -E0.101 -E0.65 -E0.55 E1.49" end="3600.00" vehsPerHour="180"/>
+</routes>
+
